@@ -174,3 +174,8 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Menu: current page and small screens ---------- */
+.top nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+@media (max-width: 420px) { .top nav a { margin-left: 12px; } }
+.legal .play { color: #fff; }
