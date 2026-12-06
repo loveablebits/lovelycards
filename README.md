@@ -9,4 +9,4 @@ The header (logo and menu) and footer are copied into every page. If you change 
   repo root (`publish = "."` in `netlify.toml`) from the `main` branch.
 - To change the site: open a pull request. Netlify builds a Deploy Preview link for it.
   Merging to `main` makes the change live within a minute or so.
-- Contact address shown on the site: hello@lovely.cards.
+- Contact address shown on the site: hello@freshonline.sg.
