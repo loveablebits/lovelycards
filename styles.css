@@ -190,3 +190,15 @@ a { color: inherit; }
   background: var(--tint);
   margin: 4px 0 20px;
 }
+
+/* ---------- Parents and Teachers pages ---------- */
+.hero p.lede { max-width: 52ch; font-size: clamp(1.05rem, 2.2vw, 1.25rem); }
+.closing { max-width: 760px; text-align: center; padding: 0 0 64px; }
+.closing h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); letter-spacing: -.02em; margin: 0 0 10px; }
+.closing p { color: var(--ink-soft); margin: 0; }
+.closing a { color: #1D4ED8; font-weight: 600; }
+@media (max-width: 540px) {
+  .top .wrap { flex-wrap: wrap; row-gap: 10px; }
+  .top nav { width: 100%; display: flex; gap: 20px; }
+  .top nav a { margin-left: 0; }
+}
