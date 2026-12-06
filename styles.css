@@ -174,3 +174,19 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Menu: current page and small screens ---------- */
+.top nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+@media (max-width: 420px) { .top nav a { margin-left: 12px; } }
+.legal .play { color: #fff; }
+
+/* ---------- Product shots on the game cards ---------- */
+.card .shot {
+  width: 100%; height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--tint);
+  margin: 4px 0 20px;
+}

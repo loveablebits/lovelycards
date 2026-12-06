@@ -1,6 +1,8 @@
 # lovely.cards
 
-The lovely.cards hub site: one page linking the four games, plus /privacy/ and /terms/.
+The lovely.cards hub site: a home page linking the four games, plus /contact/, /privacy/ and /terms/.
+
+The header (logo and menu) and footer are copied into every page. If you change one, change it on every page.
 
 - Plain static HTML and CSS. No build step, no JavaScript, no cookies, no analytics.
 - Hosted on Netlify (site `lovelycardshub`), linked to this repo. Netlify publishes the
