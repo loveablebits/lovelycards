@@ -202,3 +202,19 @@ a { color: inherit; }
   .top nav { width: 100%; display: flex; gap: 20px; }
   .top nav a { margin-left: 0; }
 }
+
+/* ---------- Benefit lists (Parents and Teachers pages) ---------- */
+.benefits .points { gap: 18px; }
+@media (min-width: 820px) { .benefits .points { grid-template-columns: repeat(2, 1fr); } }
+.benefits .points p.in { margin-top: 10px; font-size: .9rem; color: var(--ink-soft); }
+.benefits .points p.in a { color: var(--ink); font-weight: 700; }
+
+/* ---------- Small app tiles ---------- */
+.apps-strip { padding: 0 0 56px; }
+.apps-strip h2 { text-align: center; font-size: clamp(1.5rem, 3.2vw, 2rem); letter-spacing: -.02em; margin: 0 0 22px; }
+.apps-strip ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+@media (min-width: 820px) { .apps-strip ul { grid-template-columns: repeat(4, 1fr); } }
+.apps-strip a { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-weight: 800; transition: transform .2s ease, box-shadow .2s ease; }
+.apps-strip a:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.apps-strip img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.apps-strip a > span:not(.skip) { display: block; padding: 10px 14px; }
