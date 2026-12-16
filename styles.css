@@ -57,8 +57,18 @@ a { color: inherit; }
 .games { padding: 12px 0 56px; }
 .grid { display: grid; grid-template-columns: 1fr; gap: 22px; list-style: none; padding: 0; margin: 0; }
 @media (min-width: 820px) { .grid { grid-template-columns: 1fr 1fr; gap: 26px; } }
-/* An odd card out at the end (e.g. the 5th app) sits centred under the others */
-@media (min-width: 820px) { .grid > li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 13px); } }
+/* An odd card out at the end (e.g. the 5th app) stretches across both columns,
+   with its picture on the left and the text on the right */
+@media (min-width: 820px) {
+  .grid > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px;
+    grid-template-rows: auto auto auto 1fr; align-items: start;
+  }
+  .grid > li:last-child:nth-child(odd) > * { grid-column: 2; }
+  .grid > li:last-child:nth-child(odd) > .shot { grid-column: 1; grid-row: 1 / -1; margin: 4px 0 0; }
+  .grid > li:last-child:nth-child(odd) > .play { align-self: end; justify-self: start; }
+}
 
 .card {
   --accent: #2563EB;
