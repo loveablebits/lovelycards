@@ -57,6 +57,8 @@ a { color: inherit; }
 .games { padding: 12px 0 56px; }
 .grid { display: grid; grid-template-columns: 1fr; gap: 22px; list-style: none; padding: 0; margin: 0; }
 @media (min-width: 820px) { .grid { grid-template-columns: 1fr 1fr; gap: 26px; } }
+/* An odd card out at the end (e.g. the 5th app) sits centred under the others */
+@media (min-width: 820px) { .grid > li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 13px); } }
 
 .card {
   --accent: #2563EB;
@@ -82,6 +84,7 @@ a { color: inherit; }
 .card.smash    { --accent: #7C3AED; --tint: #EDE9FE; --deep: #5B21B6; }
 .card.maze     { --accent: #16A34A; --tint: #DCFCE7; --deep: #15803D; }
 .card.match2   { --accent: #F97316; --tint: #FFEDD5; --deep: #C2410C; }
+.card.worksheet { --accent: #DB2777; --tint: #FCE7F3; --deep: #BE185D; }
 
 .card-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
 .icon {
